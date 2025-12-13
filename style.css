@@ -1,6 +1,6 @@
   body{
     font-family: Arial, Helvetica;
-    background: burlywood;
+    background: rgb(155, 148, 139);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -70,7 +70,7 @@
 }  
 
  .sama-dengan{
-    background-color: darksalmon;
+    background-color: rgb(8, 131, 153);
 }  
 
 body{
@@ -83,8 +83,8 @@ body{
 .kalkulator{
     width: 300px;
     border: black;
-    background-color: gainsboro;    
-    padding: 25px;  
+    background-color: rgb(59, 118, 141);    
+    padding: 25px;
     border-radius: 12px;
 }
 
@@ -92,7 +92,7 @@ body{
     width: 90%;
     padding: 12px;
     border-radius: 8px;
-    background-color: blanchedalmond;
+    background-color: rgb(9, 127, 136);
 }
 
 table{
@@ -105,7 +105,7 @@ table{
 
 .tombol{
     padding: 16px;
-    color: whitesmoke;
+    color: rgb(241, 236, 236);
     background-color:brown;
     border-radius: 8px;
     margin: 10px;
@@ -137,7 +137,7 @@ table{
 }
 
 td :hover{
-    background-color: azure;
+    background-color: rgb(33, 44, 44);
     color: black;
     
 }
@@ -148,4 +148,4 @@ td :hover{
 
 
 
- */
+ 
